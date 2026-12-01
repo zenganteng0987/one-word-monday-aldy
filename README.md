@@ -1,6 +1,6 @@
-[![One Word Monday](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
-[![Rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/zenganteng0987/u-aldy998-one-word-monday-5ee29a92/rank.svg)](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
-[![Reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/zenganteng0987/u-aldy998-one-word-monday-5ee29a92/reward.svg)](https://make.fun/c/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/zenganteng0987/one-word-monday-aldy/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
+[![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/zenganteng0987/one-word-monday-aldy/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92?utm_source=github&utm_medium=readme&utm_campaign=u-aldy998-one-word-monday-5ee29a92)
 
 # One Word Monday
 
